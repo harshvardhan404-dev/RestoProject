@@ -1,0 +1,49 @@
+<div class="booking-container">
+  <h1 class="form-title">🍽️ Book a Table</h1>
+
+  <div *ngIf="selectedRestaurant" class="selected-restro">
+    <h3>Booking for: <span class="highlight">{{ selectedRestaurant.name }}</span></h3>
+    <p>{{ selectedRestaurant.cuisine }} • {{ selectedRestaurant.address }}</p>
+  </div>
+
+  <form [formGroup]="bookingDetails" (ngSubmit)="captureBookingDetails()" class="booking-form">
+    <div class="form-group">
+      <label for="bdate">Booking Date</label>
+      <input type="date" id="bdate" formControlName="bookingDate" />
+    </div>
+
+    <div class="form-group">
+      <label for="btime">Booking Time</label>
+      <input type="time" id="btime" formControlName="bookingTime" />
+      <p class="error" *ngIf="timeError">{{ timeError }}</p>
+    </div>
+
+    <div class="form-group">
+      <label for="headCount">No of People</label>
+      <input type="number" id="headCount" formControlName="headCount" min="1" />
+    </div>
+
+    <button type="submit" class="submit-btn">
+  Confirm Booking
+</button>
+  </form>
+
+  <!-- Booking History -->
+  <div *ngIf="bookings.length > 0" class="booking-history">
+  <h2>Your Bookings</h2>
+  <div *ngFor="let booking of bookings" class="booking-card thumb-style">
+    <img [src]="booking.image" alt="{{ booking.restaurantName }}" class="thumb-img" />
+    <div class="card-details">
+      <h4>{{ booking.restaurantName }}</h4>
+      <p><strong>Date:</strong> {{ booking.date }}</p>
+      <p><strong>Time:</strong> {{ booking.time }}</p>
+      <p><strong>People:</strong> {{ booking.headCount ?? booking.people }}</p>
+    </div>
+  </div>
+</div>
+
+
+  <ng-template [ngIf]="bookings.length === 0">
+    <p>No bookings yet. Book a table to get started!</p>
+  </ng-template>
+</div>

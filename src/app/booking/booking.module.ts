@@ -1,15 +1,21 @@
 import { NgModule } from '@angular/core';
 import { CommonModule } from '@angular/common';
-import { BookingComponent } from './booking.component';
+import { BookTableComponent } from './book-table/book-table.component';
+import { ReactiveFormsModule } from '@angular/forms';
 
 
 
 @NgModule({
   declarations: [
-    BookingComponent
+    BookTableComponent,
+    
   ],
   imports: [
-    CommonModule
+    CommonModule,
+    ReactiveFormsModule
+  ],
+  exports: [
+    BookTableComponent
   ]
 })
 export class BookingModule { }

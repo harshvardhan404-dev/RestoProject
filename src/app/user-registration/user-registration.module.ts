@@ -1,16 +1,19 @@
 import { NgModule } from '@angular/core';
 import { CommonModule } from '@angular/common';
-import { UserRegistrationComponent } from './user-registration.component';
-
+import { UserRegisterComponent } from './user-register/user-register.component';
+import { FormsModule } from '@angular/forms';
+import { RegistrationRoutingModule } from './registration-routing.module'; 
 
 
 @NgModule({
   declarations: [
-    UserRegistrationComponent
+    UserRegisterComponent
   ],
   imports: [
-    CommonModule
+    CommonModule,
+    FormsModule,//foe static forms
+    RegistrationRoutingModule
   ],
-  exports: [UserRegistrationComponent] 
+  exports:[UserRegisterComponent]
 })
 export class UserRegistrationModule { }

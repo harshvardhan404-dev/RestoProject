@@ -1,0 +1,276 @@
+{
+  "restaurants": [
+    {
+      "id": "1",
+      "name": "Conrad pune",
+      "cuisine": "Indian",
+      "rating": 4.5,
+      "image": "assets/images/resto-list.jpg",
+      "openingTime": "10:00",
+      "closingTime": "23:00"
+    },
+    {
+      "id": "2",
+      "name": "Olive",
+      "cuisine": "Italian",
+      "rating": 4.2,
+      "image": "assets/images/restro-list1.jpg",
+      "openingTime": "11:00",
+      "closingTime": "22:30"
+    },
+    {
+      "id": "3",
+      "name": "La plazo",
+      "cuisine": "Chinese",
+      "rating": 4.7,
+      "image": "assets/images/resto-list3.jpeg",
+      "openingTime": "12:00",
+      "closingTime": "23:30"
+    },
+    {
+      "id": "4",
+      "name": "Spice Garden",
+      "cuisine": "Indian",
+      "rating": 4.3,
+      "image": "assets/images/resto-list4.avif",
+      "openingTime": "09:00",
+      "closingTime": "22:00"
+    },
+    {
+      "id": "5",
+      "name": "Pasta ",
+      "cuisine": "Italian",
+      "rating": 4.6,
+      "image": "assets/images/resto-list4.jpeg",
+      "openingTime": "11:00",
+      "closingTime": "23:00"
+    },
+    {
+      "id": "6",
+      "name": "Dragon",
+      "cuisine": "Chinese",
+      "rating": 4.4,
+      "image": "assets/images/resto-list5.jpeg",
+      "openingTime": "10:30",
+      "closingTime": "22:30"
+    },
+    {
+      "id": "7",
+      "name": "Sushi World",
+      "cuisine": "Japanese",
+      "rating": 4.8,
+      "image": "assets/images/resto-list2.jpg",
+      "openingTime": "12:00",
+      "closingTime": "23:00"
+    },
+    {
+      "id": "8",
+      "name": "Le al al ",
+      "cuisine": "French",
+      "rating": 4.5,
+      "image": "assets/images/resto-list3.avif",
+      "openingTime": "10:00",
+      "closingTime": "22:00"
+    },
+    {
+      "id": "9",
+      "name": "Taco Town",
+      "cuisine": "Mexican",
+      "rating": 4.3,
+      "image": "assets/images/resto-list7.avif",
+      "openingTime": "11:00",
+      "closingTime": "22:30"
+    },
+    {
+      "id": "10",
+      "name": "Taco city",
+      "cuisine": "Mexican",
+      "rating": 4.2,
+      "image": "assets/images/restro-list1.avif",
+      "openingTime": "12:00",
+      "closingTime": "23:30"
+    },
+    {
+      "id": "11",
+      "name": "BBQ Nation",
+      "cuisine": "Grill",
+      "rating": 4.6,
+      "image": "assets/images/resto-list.jpg",
+      "openingTime": "12:00",
+      "closingTime": "23:00"
+    },
+    {
+      "id": "12",
+      "name": "Paneer Delight",
+      "cuisine": "Vegetarian",
+      "rating": 4.4,
+      "image": "assets/images/resto-list.jpg",
+      "openingTime": "09:30",
+      "closingTime": "21:30"
+    },
+    {
+      "id": "13",
+      "name": "Sea Dleight",
+      "cuisine": "Seafood",
+      "rating": 4.7,
+      "image": "assets/images/resto-list.jpg",
+      "openingTime": "11:00",
+      "closingTime": "23:30"
+    },
+    {
+      "id": "14",
+      "name": "Burger King",
+      "cuisine": "Fast Food",
+      "rating": 4.1,
+      "image": "assets/images/resto-list.jpg",
+      "openingTime": "10:00",
+      "closingTime": "22:00"
+    },
+    {
+      "id": "15",
+      "name": "Kebab King",
+      "cuisine": "Mughlai",
+      "rating": 4.5,
+      "image": "assets/images/resto-list.jpg",
+      "openingTime": "12:00",
+      "closingTime": "23:30"
+    },
+    {
+      "id": "16",
+      "name": "Urban Cafe",
+      "cuisine": "Cafe",
+      "rating": 4.3,
+      "image": "assets/images/resto-list.jpg",
+      "openingTime": "08:00",
+      "closingTime": "20:00"
+    },
+    {
+      "id": "17",
+      "name": "Punjab Tandoor",
+      "cuisine": "North Indian",
+      "rating": 4.6,
+      "image": "assets/images/resto-list.jpg",
+      "openingTime": "11:00",
+      "closingTime": "23:00"
+    },
+    {
+      "id": "18",
+      "name": "Mediterraneo",
+      "cuisine": "Mediterranean",
+      "rating": 4.4,
+      "image": "assets/images/resto-list.jpg",
+      "openingTime": "12:00",
+      "closingTime": "22:00"
+    },
+    {
+      "id": "19",
+      "name": "Royal Thali",
+      "cuisine": "Rajasthani",
+      "rating": 4.5,
+      "image": "assets/images/resto-list.jpg",
+      "openingTime": "10:30",
+      "closingTime": "22:30"
+    },
+    {
+      "id": "20",
+      "name": "Greek Delight",
+      "cuisine": "Greek",
+      "rating": 4.2,
+      "image": "assets/images/resto-list.jpg",
+      "openingTime": "11:30",
+      "closingTime": "23:00"
+    }
+  ],
+  "bookings": [
+    {
+      "id": "e3a3",
+      "user_id": 1,
+      "rest_id": "2",
+      "date": "2025-09-11",
+      "time": "12:26",
+      "headCount": 3,
+      "restaurantName": "Olive",
+      "image": "assets/images/restro-list1.jpg"
+    },
+    {
+      "id": "9752",
+      "user_id": 1,
+      "rest_id": "7",
+      "date": "2025-10-02",
+      "time": "21:33",
+      "headCount": 4,
+      "restaurantName": "Sushi World",
+      "image": "assets/images/resto-list2.jpg"
+    },
+    {
+      "id": "6e1d",
+      "user_id": 1,
+      "rest_id": "9",
+      "date": "2025-09-11",
+      "time": "13:47",
+      "headCount": 7,
+      "restaurantName": "Taco Town",
+      "image": "assets/images/resto-list7.avif"
+    },
+    {
+      "id": "76ee",
+      "user_id": 1,
+      "rest_id": "1",
+      "date": "2025-09-20",
+      "time": "18:30",
+      "headCount": 2,
+      "restaurantName": "Conrad",
+      "image": "assets/images/resto-list.jpg"
+    },
+    {
+      "id": "5017",
+      "user_id": 1,
+      "rest_id": "1",
+      "date": "2025-09-12",
+      "time": "12:22",
+      "headCount": 5,
+      "restaurantName": "Conrad",
+      "image": "assets/images/resto-list.jpg"
+    },
+    {
+      "id": "fc65",
+      "user_id": 1,
+      "rest_id": "1",
+      "date": "2025-09-19",
+      "time": "10:41",
+      "headCount": 4,
+      "restaurantName": "Conrad pune",
+      "image": "assets/images/resto-list.jpg"
+    }
+  ],
+  "users": [
+    {
+      "id": "bfaf",
+      "name": "Harshwardhan Sonawane",
+      "email": "harshvardhansonawane2@gmail.com",
+      "phone": "2342356656",
+      "password": "ADCSC56"
+    },
+    {
+      "id": "ec81",
+      "name": "Harshwardhan Vijay Sonawane",
+      "email": "harshvardhansonawane2@gmail.com",
+      "phone": "8530728489",
+      "password": "asfdgxbhn78"
+    },
+    {
+      "id": "b70e",
+      "name": "Harshwardhan Vijay Sonawane",
+      "email": "harshvardhansonawane2@gmail.com",
+      "phone": "8530728489",
+      "password": "fgdchnvhnbzs45"
+    },
+    {
+      "id": "4128",
+      "name": "raj sharma",
+      "email": "raj@gmail.com",
+      "phone": "2435645746",
+      "password": "sfghjgjmnxdf567"
+    }
+  ]
+}

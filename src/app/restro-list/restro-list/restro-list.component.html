@@ -1,0 +1,11 @@
+<div class="restro-list-container">
+  <h2 class="headline">🍴 Restaurants — Choose a restaurant to book a table</h2>
+
+  <div class="card-container">
+    <app-restro-card
+      *ngFor="let r of restaurants"
+      [restro]="r"
+      (book)="handleBooking($event)">
+    </app-restro-card>
+  </div>
+</div>

@@ -1,0 +1,12 @@
+<div class="card">
+  <img [src]="restro.image" alt="{{restro.name}}" class="card-img">
+
+  <div class="card-content">
+    <h2>{{ restro.name }}</h2>
+    <p>{{ restro.cuisine }}</p>
+    <p class="rating">⭐ {{ restro.rating }}</p>
+    <p class="timing">🕒 {{ restro.openingTime }} – {{ restro.closingTime }}</p>
+  </div>
+
+  <button (click)="onBook()">Book Now</button>
+</div>
